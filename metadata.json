@@ -1,0 +1,5 @@
+{
+  "name": "EDU DINSI",
+  "description": "A responsive blog website that fetches content live from a Google Sheet, featuring a 5-star rating system and information about the creator.",
+  "requestFramePermissions": []
+}
